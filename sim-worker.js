@@ -1,0 +1,1 @@
+importScripts('engine.js');onmessage=e=>{try{let r=CircuitEngine.simulate(e.data.parts,e.data.config,e.data.options);r.last.grounded=[...r.last.grounded];postMessage(r)}catch(err){postMessage({error:err.message})}};
